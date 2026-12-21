@@ -67,7 +67,7 @@ def build(src, pretrained):
 
 
 @torch.no_grad()
-def features(m, post, x, size, mean, std, dev, bs=256):
+def features(m, post, x, size, mean, std, dev, bs=32):
     mean = torch.tensor(mean, device=dev).view(1, 3, 1, 1)
     std = torch.tensor(std, device=dev).view(1, 3, 1, 1)
     out = []
